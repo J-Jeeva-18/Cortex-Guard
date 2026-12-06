@@ -18,4 +18,25 @@ Thumbs.db
 
 # Temporary files
 *.tmp
-*.log
+*.logcortexguard_report_*.csv
+cortexguard_simulation_session_*.csv
+cortexguard_telemetry_*.csv
+reports/generated/
+dashboard/app/dashboard/*backup*.py
+dashboard/app/dashboard/*_original.py
+dashboard/app/dashboard/*_before_*.py
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+cortexguard_report_*.csv
+cortexguard_simulation_session_*.csv
+cortexguard_telemetry_*.csv
+reports/generated/
+dashboard/app/dashboard/*backup*.py
+dashboard/app/dashboard/*_original.py
+dashboard/app/dashboard/*_before_*.py
+__pycache__/
+*.py[cod]
+.venv/
+venv/
