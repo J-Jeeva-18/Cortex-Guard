@@ -18,17 +18,17 @@
 
 ##### \-------------------------------------------------------------------------
 
-##### | Item           | Details                                              |
+##### | Item            |Details                                              |
 
-##### |----------------|------------------------------------------------------|
+##### 
 
-##### | Project name   | CortexGuard                                          |
+#####  Project name   : CortexGuard                                          |
 
-##### | Domain         | Embedded Systems, Firmware Diagnostics, and Security |
+#####  Domain         : Embedded Systems, Firmware Diagnostics, and Security |
 
-##### | Hardware       | STM32 ARM Cortex-M                                   |
+#####  Hardware       | STM32 ARM Cortex-M                                   |
 
-##### | Software       | FreeRTOS, Python Dashboard, SQLite, Plotly Dash      |
+#####  Software       | FreeRTOS, Python Dashboard, SQLite, Plotly Dash      |
 
 ##### | Current status | Phase 1 completed                                    |
 
