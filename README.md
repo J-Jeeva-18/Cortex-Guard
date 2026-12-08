@@ -58,9 +58,9 @@
 # 
 
 ##### ┌────────────────────┐
-##### │ STM32 ARM Cortex-M ###│                             
-##### │ FreeRTOS Firmware ####│
-##### │ Runtime Diagnostics####│
+##### │ STM32 ARM Cortex-M │                             
+##### │ FreeRTOS Firmware  │
+##### │ Runtime Diagnostics│
 ##### └──────────┬─────────┘
 #####   Embedded Telemetry
 ##### ┌──────────▼────────┐
