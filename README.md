@@ -25,7 +25,7 @@
 #####  Software       : FreeRTOS, Python Dashboard, SQLite, Plotly Dash      
 
 #####  Current status : Phase 1 completed                                    
-
+#
 
 #### 
 
@@ -62,9 +62,7 @@
 ##### │ FreeRTOS Firmware  │
 ##### │ Runtime Diagnostics│
 ##### └──────────┬─────────┘
-#####            │
-#####      Embedded Telemetry
-#####            │
+#####   Embedded Telemetry
 ##### ┌──────────▼────────┐
 ##### | Python Dashboard  │       
 ##### | Plotly Dash       │          
