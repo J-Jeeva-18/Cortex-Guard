@@ -17,7 +17,7 @@
 ##### 
 
 #####  Project name   : CortexGuard                                         
-
+#
 #####  Domain         : Embedded Systems, Firmware Diagnostics, and Security 
 
 #####  Hardware       : STM32 ARM Cortex-M                                   
@@ -57,27 +57,24 @@
 
 # 
 
-##### ┌──────────────────────────────┐
-##### │       STM32 ARM Cortex-M     │
-##### │                              │
-##### │       FreeRTOS Firmware      │
-##### │                              │
-##### │    Runtime Diagnostics       │
-##### └──────────────┬───────────────┘
-#####                │
+##### ┌────────────────────┐
+##### │ STM32 ARM Cortex-M │                             
+##### │ FreeRTOS Firmware  │
+##### │ Runtime Diagnostics│
+##### └──────────┬─────────┘
+#####            │
 #####      Embedded Telemetry
-#####                │
-##### ┌──────────────▼───────────────┐
-##### │        Python Dashboard      │
-##### │                              │
-##### │          Plotly Dash         │
-##### │                              │
-##### │       SQLite Data Store      │
-##### └──────────────────────────────┘
+#####            │
+##### ┌──────────▼────────┐
+##### | Python Dashboard  │       
+##### | Plotly Dash       │          
+##### │ SQLite Data Store │
+##### └───────────────────┘
 
 # 
 
 ### \## Technology Stack
+#
 
 #####  Embedded hardware          : STM32 ARM Cortex-M 
 
@@ -89,9 +86,7 @@
 
 #####  Data storage               : SQLite             
 
-
-
-
+#
 
 
 ### \## Project Status
