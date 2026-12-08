@@ -14,25 +14,18 @@
 
 #### \## Project Details
 
-
-
-##### \-------------------------------------------------------------------------
-
-##### | Item            |Details                                              |
-
 ##### 
 
-#####  Project name   : CortexGuard                                          |
+#####  Project name   : CortexGuard                                         
 
-#####  Domain         : Embedded Systems, Firmware Diagnostics, and Security |
+#####  Domain         : Embedded Systems, Firmware Diagnostics, and Security 
 
-#####  Hardware       | STM32 ARM Cortex-M                                   |
+#####  Hardware       : STM32 ARM Cortex-M                                   
 
-#####  Software       | FreeRTOS, Python Dashboard, SQLite, Plotly Dash      |
+#####  Software       : FreeRTOS, Python Dashboard, SQLite, Plotly Dash      
 
-##### | Current status | Phase 1 completed                                    |
+#####  Current status : Phase 1 completed                                    
 
-##### \-------------------------------------------------------------------------
 
 #### 
 
@@ -65,60 +58,37 @@
 # 
 
 ##### ┌──────────────────────────────┐
-
 ##### │       STM32 ARM Cortex-M     │
-
 ##### │                              │
-
 ##### │       FreeRTOS Firmware      │
-
 ##### │                              │
-
 ##### │    Runtime Diagnostics       │
-
 ##### └──────────────┬───────────────┘
-
-##### &#x20;              │
-
-##### &#x20;      Embedded Telemetry
-
-##### &#x20;              │
-
+#####                │
+#####      Embedded Telemetry
+#####                │
 ##### ┌──────────────▼───────────────┐
-
 ##### │        Python Dashboard      │
-
 ##### │                              │
-
 ##### │          Plotly Dash         │
-
 ##### │                              │
-
 ##### │       SQLite Data Store      │
-
 ##### └──────────────────────────────┘
 
 # 
 
 ### \## Technology Stack
 
-##### \---------------------------------------------------
+#####  Embedded hardware          : STM32 ARM Cortex-M 
 
-##### | Component                  | Technology         |
+#####  Real-time operating system : FreeRTOS           
 
-##### |----------------------------|--------------------|
+#####  Dashboard                  : Python             
 
-##### | Embedded hardware          | STM32 ARM Cortex-M |
+#####  Dashboard visualization    : Plotly Dash        
 
-##### | Real-time operating system | FreeRTOS           |
+#####  Data storage               : SQLite             
 
-##### | Dashboard                  | Python             |
-
-##### | Dashboard visualization    | Plotly Dash        |
-
-##### | Data storage               | SQLite             |
-
-##### \---------------------------------------------------
 
 
 
